@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    background-color: rgb(190, 255, 255);
+    font-family: Arial, Helvetica, sans-serif;
+}
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+    border-radius: 6px;
+}
+
+.container{
+    background-color: aqua;
+    box-shadow: 0 0 50px rgb(43, 42, 42);
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+    gap: 5px;
+    width: 400px;
+    border-radius: 6px;
+}
+
+.titulo{
+    color: rgb(0, 0, 0);
+    text-align: center;
+    font-weight: 200;
+}
+.caixa-texto1{
+    text-align: center;
+    padding: 2px;
+    border-radius: 16px black;
+}
+
+.caixa-texto2{
+    text-align: center;
+    padding: 2px;
+    border-radius: 16px black;
+}
+
+.bota-somar{
+    padding: 2px;
+    border-radius: 6px;
+    background-color: rgb(88, 88, 88);
+    border: none;
+    cursor: pointer;
+    
+}
+.bota-subtrair{
+    padding: 2px;
+    border-radius: 6px;
+    background-color: rgb(88, 88, 88);
+    border: none;
+    cursor: pointer;
+}
+.boao-multiplicar{
+    padding: 2px;
+    border-radius: 6px;
+    background-color: rgb(88, 88, 88);
+    border: none;
+    cursor: pointer;
+}
+.bota-subtrair{
+    padding: 2px;
+    border-radius: 6px;
+    background-color: rgb(88, 88, 88);
+    border: none;
+    cursor: pointer;
+}
+.resultado{
+    background-color: rgb(243, 243, 243);
+    height: 50px;
+    width: 370px;
+    border-radius: 6px;
+    border: 2px solid black;
+    color: black;
+    padding: 16px;
+}
